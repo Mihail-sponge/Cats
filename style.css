@@ -1,0 +1,42 @@
+body {
+    background-color: wheat;
+}
+
+.container-fluid {
+    background-color: rgb(231, 230, 158);
+}
+
+.main__hero {
+    height: 500px;
+    margin-bottom: 50px;
+}
+
+.hero__text {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+}
+
+button {
+    width: 100px;
+    background-color: brown;
+}
+
+.card {
+    height: 30%;
+}
+
+
+.text-center {
+    background-image: url(img/2.jfif);
+}
+
+.mx-auto {
+    background-color: aliceblue;
+}
+
+.btn-outline-secondary:hover {
+    scale: 0.0001;
+    transition: 0.2s;
+}
